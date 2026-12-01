@@ -3,16 +3,16 @@
     "product_name": "AccessPulse US",
     "snapshot_id": "SNAP-R03-2026-12-01",
     "round": "R03",
-    "cutoff_et": "2026-12-01T14:46:29-05:00",
+    "cutoff_et": "2026-12-01T14:48:11-05:00",
     "cutoff_utc": "2026-12-01T16:30:00Z",
-    "published_at_et": "2026-12-01T14:46:29-05:00",
+    "published_at_et": "2026-12-01T14:48:11-05:00",
     "seven_day_window_start_et": "2026-11-25",
-    "seven_day_window_end_et": "2026-12-01T14:46:29-05:00",
+    "seven_day_window_end_et": "2026-12-01T14:48:11-05:00",
     "ninety_day_window_end_et": "2027-03-01",
     "last_full_success_et": "2026-12-01T14:46:29-05:00",
-    "last_run_et": "2026-12-01T14:46:29-05:00",
-    "last_run_status": "success",
-    "gap_summary": "本轮 8 个自动化监测源全部 HTTP 200 正常；历史人工受限源（Medicaid.gov / Vertex / Coherus IR）及会员合同级表单仍按缺口保留。",
+    "last_run_et": "2026-12-01T14:48:11-05:00",
+    "last_run_status": "partial_failure",
+    "gap_summary": "本轮失败/缺口来源：FDA Press Announcements (HTTP 404)；FDA Novel Drug Approvals 2026 (HTTP 404)（已保留其余正常来源数据，最近完整核查时间未前移）",
     "coverage_note": "已核查 Federal Register (12/01 0 条 CMS/FDA)、CMS Newsroom/MFP CSV、FDA 审批与公告、UHC 12/01 08:00–11:27 ET 官网公告（新增 2027 MA/PDP 目录剔除 10 药与 12/15 专科转诊简化）及 SEC EDGAR。",
     "r02_to_r03_corrections": [
       {
@@ -32,30 +32,29 @@
         "evidence_url": "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf#page=3"
       }
     ],
-    "last_run_id": "RUN-1796154391551",
+    "last_run_id": "RUN-1796154493184",
     "checked_sources_scope": [
       "Federal Register API (CMS/FDA) (HTTP 200 · 正常)",
       "CMS Newsroom (HTTP 200 · 正常)",
-      "FDA Press Announcements (HTTP 200 · 正常)",
-      "FDA Novel Drug Approvals 2026 (HTTP 200 · 正常)",
+      "FDA Press Announcements (HTTP 404 · 失败/缺口)",
+      "FDA Novel Drug Approvals 2026 (HTTP 404 · 失败/缺口)",
       "UHC Medicare 2027 Formulary (HTTP 200 · 正常)",
       "UHC Commercial MPUB Index Dec 2026 (HTTP 200 · 正常)",
       "UHC Leqvio Policy 2027D0101M (PDF) (HTTP 200 · 正常)",
       "UHC Dec Monthly Overview (HTTP 200 · 正常)"
     ],
     "unchanged_skip_demo": {
-      "source_name": "UHC Leqvio Policy 2027D0101M (PDF)",
-      "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/index/commercial/leqvio-01012027.pdf",
-      "sha256": "47f7403e40bcd878da9496f9b72af65f0e70808b059df4932bd61c246e5e5ece",
+      "source_name": "Federal Register API (CMS/FDA)",
+      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=centers-for-medicare-medicaid-services&conditions%5Bagencies%5D%5B%5D=food-and-drug-administration&conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-01&per_page=25&order=newest",
+      "sha256": "d6cee689f7f5a3e10652c291879faf67ec5bc3ed4881e6470ba599238e0947c1",
       "http_status": 200,
-      "checked_at_et": "2026-12-01T14:46:29-05:00",
+      "checked_at_et": "2026-12-01T14:48:11-05:00",
       "skipped_steps": [
-        "pdf_text_extraction",
         "clause_diff_extraction",
         "lightweight_llm_verification",
         "event_summary_rewrite"
       ],
-      "reason": "该正式政策 PDF 连续两次核查的 SHA-256 摘要完全一致，程序直接跳过 PDF 文本解析与模型复读（0 Token）。"
+      "reason": "本次核查的归一化内容 SHA-256 与上次基线一致，程序直接跳过差异提取与模型复读。"
     },
     "usage_ledger_rows": [
       {
@@ -3438,6 +3437,106 @@
     }
   ],
   "pipeline_runs": [
+    {
+      "run_id": "RUN-1796154493184",
+      "started_at_et": "2026-12-01T14:48:11-05:00",
+      "completed_at_et": "2026-12-01T14:48:11-05:00",
+      "status": "partial_failure",
+      "status_label": "部分成功（保留未失败源更新）",
+      "mode": "github_actions_morning",
+      "coverage_window": "2026-12-01 — 2026-12-01T14:48:11-05:00",
+      "sources_checked": [
+        {
+          "name": "Federal Register API (CMS/FDA)",
+          "status": "ok",
+          "http": 200,
+          "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=centers-for-medicare-medicaid-services&conditions%5Bagencies%5D%5B%5D=food-and-drug-administration&conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-01&per_page=25&order=newest",
+          "sha256": "d6cee689f7f5a3e10652c291879faf67ec5bc3ed4881e6470ba599238e0947c1",
+          "note": "SHA-256 unchanged; skipped diff extraction & model read"
+        },
+        {
+          "name": "CMS Newsroom",
+          "status": "ok",
+          "http": 200,
+          "url": "https://www.cms.gov/newsroom/articles",
+          "sha256": "dc92c5dd92d0a1f5aef3b431934a15df8e207cc0bc297e828a7d614745ae5e5b",
+          "note": "SHA-256 unchanged; skipped model read"
+        },
+        {
+          "name": "FDA Press Announcements",
+          "status": "failed",
+          "http": 404,
+          "url": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
+          "note": "HTTP 404"
+        },
+        {
+          "name": "FDA Novel Drug Approvals 2026",
+          "status": "failed",
+          "http": 404,
+          "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+          "note": "HTTP 404"
+        },
+        {
+          "name": "UHC Medicare 2027 Formulary",
+          "status": "ok",
+          "http": 200,
+          "url": "https://www.uhcprovider.com/en/resource-library/news/2026/medicare-prescription-formulary-updates-2027.html",
+          "sha256": "955676497739ced2c30c3ed4076383bc4bda7a01e14295807a675e5100b413b0",
+          "note": "SHA-256 unchanged; skipped model read"
+        },
+        {
+          "name": "UHC Commercial MPUB Index Dec 2026",
+          "status": "ok",
+          "http": 200,
+          "url": "https://www.uhcprovider.com/en/resource-library/news/2026/mpub-updates-dec-2026.html",
+          "sha256": "86c4ae8dccdc34cf57323cfde139afcaf72c58e9756f727b710367d00f9639d6",
+          "note": "SHA-256 unchanged; skipped model read"
+        },
+        {
+          "name": "UHC Leqvio Policy 2027D0101M (PDF)",
+          "status": "ok",
+          "http": 200,
+          "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/index/commercial/leqvio-01012027.pdf",
+          "sha256": "47f7403e40bcd878da9496f9b72af65f0e70808b059df4932bd61c246e5e5ece",
+          "note": "SHA-256 unchanged; skipped model read"
+        },
+        {
+          "name": "UHC Dec Monthly Overview",
+          "status": "ok",
+          "http": 200,
+          "url": "https://www.uhcprovider.com/en/resource-library/news/2026/policy-protocol-overview-dec-2026.html",
+          "sha256": "f40d473bcd80eed46131156ddb52aeddc729d870f5bb82238a730ab20227d19a",
+          "note": "SHA-256 unchanged; skipped model read"
+        }
+      ],
+      "events_added": 0,
+      "events_updated": 0,
+      "duplicates_skipped": 0,
+      "today_new_count": 4,
+      "is_frozen_snapshot": false,
+      "published_at_et": "2026-12-01T14:48:11-05:00",
+      "llm_telemetry": {
+        "verification_mode": "skipped_no_source_changes",
+        "model": "none (skipped unchanged sources)",
+        "reasoning_effort": "none",
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "statistical_scope": "程序端 8 源哈希比对与规则过滤（未触发额外模型 API 调用）",
+        "skipped_steps": [
+          "clause_diff_extraction",
+          "lightweight_llm_verification",
+          "brief_regeneration",
+          "Federal Register API (CMS/FDA) (hash unchanged)",
+          "CMS Newsroom (hash unchanged)",
+          "UHC Medicare 2027 Formulary (hash unchanged)",
+          "UHC Commercial MPUB Index Dec 2026 (hash unchanged)",
+          "UHC Leqvio Policy 2027D0101M (PDF) (hash unchanged)",
+          "UHC Dec Monthly Overview (hash unchanged)"
+        ],
+        "orchestration_note": "本轮由 Antigravity Agent (Gemini 4 Hydrogen, high) 执行 R03 源码改造与原文核验（平台未暴露会话 Token）；日常增量脚本外调模型层在未变更或未配置 GEMINI_API_KEY 时消耗 0 Token。"
+      }
+    },
     {
       "run_id": "RUN-1796154391551",
       "started_at_et": "2026-12-01T14:46:29-05:00",
