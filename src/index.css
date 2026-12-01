@@ -207,9 +207,16 @@ a:focus-visible,
 
 .metric-pill {
   display: inline-flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 5px;
   color: var(--text-muted);
+}
+
+.modal-sheet .badge {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .metric-pill strong {
