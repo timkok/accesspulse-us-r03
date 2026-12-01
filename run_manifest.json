@@ -1,15 +1,15 @@
 {
-  "round": "R02",
-  "prompt_version": "00_MASTER_PROMPT｜美国制药商业情报工作台｜R02 v1.0",
+  "round": "R03",
+  "prompt_version": "00_MASTER_PROMPT｜美国制药商业情报工作台｜R03",
   "model_display_name": "Gemini 4 Hydrogen",
   "visible_version": null,
-  "visible_version_note": "Platform UI Model Selection displays 'Gemini 4 Hydrogen (High)'; no separate minor build string is disclosed.",
+  "visible_version_note": "Platform UI displays 'Gemini 4 Hydrogen (High)'; no separate minor build string is disclosed.",
   "platform": "Antigravity",
   "run_mode": "agent",
-  "reasoning_effort": "high (construction phase)",
+  "reasoning_effort": "high",
   "temperature": null,
   "token_limit": null,
-  "undisclosed_parameters_note": "temperature and token_limit are not exposed in the Antigravity UI.",
+  "undisclosed_parameters_note": "Platform does not expose exact temperature, token_limit, or session input/output token counts.",
   "capabilities": {
     "web_search": true,
     "code_execution_and_http_fetch": true,
@@ -22,41 +22,86 @@
     "write_file",
     "edit_file",
     "run_command",
-    "search_web",
     "update_steps",
-    "update_focus"
+    "manage_task"
   ],
-  "run_id": "5598fac7",
-  "submission_folder_name": "Gemini-4-Hydrogen__Antigravity__agent__effort-high__R02__20261201T164821Z-5598fac7",
-  "submission_folder_id": "1fyjtnCPKh-aFVs7htkbQR7eLbiUUu8oV",
-  "r01_preserved_folder_id": "1DtnS0b1ngyXjgLDmWq2FGs9gAX20qDBE",
-  "start_time_utc": "2026-12-01T16:48:21Z",
-  "completed_time_utc": "2026-12-01T17:02:56Z",
+  "run_id": "865ffc57",
+  "submission_folder_name": "Gemini-4-Hydrogen__Antigravity__agent__effort-high__R03__20261201T194729Z-865ffc57",
+  "submission_folder_id": "1x5mhOw76Z-DcEQiqigH3nDdjC6t0BEjU",
+  "start_time_utc": "2026-12-01T19:47:29Z",
+  "completed_time_utc": "2026-12-01T19:53:00Z",
+  "r02_handover_proof": {
+    "r01_preserved_folder_id": "1DtnS0b1ngyXjgLDmWq2FGs9gAX20qDBE",
+    "r02_preserved_folder_id": "1fyjtnCPKh-aFVs7htkbQR7eLbiUUu8oV",
+    "r02_preserved_public_url": "https://timkok.github.io/accesspulse-us/",
+    "r02_source_zip_drive_id": "1dadeEUyMA32vlTo4XjQ0nGLWjy-o6Br-",
+    "r02_source_zip_sha256": "83aa3e1e7c4d85f1e319b0d17207b5fd30648e4108f3bcfa61d2e6541f3c9158"
+  },
   "snapshots": {
     "r01_fixed_cutoff_et": "2026-12-01T07:00:00-05:00",
-    "r02_acceptance_cutoff_et": "2026-12-01T11:30:00-05:00"
+    "r02_fixed_cutoff_et": "2026-12-01T11:30:00-05:00",
+    "r03_full_check_cutoff_et": "2026-12-01T14:46:29-05:00",
+    "r03_latest_cloud_cutoff_et": "2026-12-01T14:48:11-05:00"
   },
-  "public_mobile_url": "https://timkok.github.io/accesspulse-us/",
-  "github_repo": "https://github.com/timkok/accesspulse-us",
-  "deployment_status": "public_readonly_github_pages_https (anonymous POST blocked HTTP 405; editing/publishing restricted to owner & CI)",
-  "daily_update_policy": {
-    "configured_light_model": "gemini-2.5-flash-lite (thinkingBudget=0, low reasoning effort, diff-only) with deterministic 0-token rule fallback when GEMINI_API_KEY is unset",
-    "observed_daily_run_model": "none (skipped_no_source_changes / deterministic_rule_engine)",
-    "observed_daily_calls": 0,
-    "observed_input_tokens": 0,
-    "observed_output_tokens": 0,
-    "visitor_browsing_tokens": 0
+  "public_mobile_url": "https://timkok.github.io/accesspulse-us-r03/",
+  "github_repo": "https://github.com/timkok/accesspulse-us-r03",
+  "deployment_status": "public_readonly_github_pages_https (independent repo & URL; anonymous POST rejected HTTP 405; R02 original URL untouched)",
+  "usage_ledger": {
+    "construction_stage": {
+      "model": "Gemini 4 Hydrogen (minor version undisclosed)",
+      "reasoning_effort": "high",
+      "calls": "未提供",
+      "input_tokens": "未提供",
+      "output_tokens": "未提供",
+      "scope": "Upgrade R02 codebase, primary-source re-audit (Leqvio/UHC/CMS), test development, and deployment."
+    },
+    "this_update_run": {
+      "script_external_llm_layer": {
+        "model": "none (skipped unchanged sources / deterministic rules)",
+        "reasoning_effort": "none",
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "scope": "8-source HTTP check, normalized HTML/PDF SHA-256 comparison, Federal Register filtering, reconciliation, and CSV/JSON publish."
+      },
+      "agent_orchestration_and_verification_layer": {
+        "model": "Gemini 4 Hydrogen (minor version undisclosed)",
+        "reasoning_effort": "high",
+        "calls": "未提供",
+        "input_tokens": "未提供",
+        "output_tokens": "未提供",
+        "scope": "Manual/agent primary verification of Leqvio 2027D0101M & R02->R03 corrections and orchestrating live cloud run; not falsely collapsed to 0 tokens."
+      }
+    },
+    "visitor_operations": {
+      "model": "none (pure client-side static UI)",
+      "reasoning_effort": "none",
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "scope": "Anonymous mobile/desktop reading, multi-facet filtering, snapshot switching, brief/MBA note generation."
+    },
+    "unchanged_file_skip_example": {
+      "source_name": "Federal Register API (CMS/FDA)",
+      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=centers-for-medicare-medicaid-services&conditions%5Bagencies%5D%5B%5D=food-and-drug-administration&conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-01&per_page=25&order=newest",
+      "sha256": "d6cee689f7f5a3e10652c291879faf67ec5bc3ed4881e6470ba599238e0947c1",
+      "skipped_steps": ["clause_diff_extraction", "lightweight_llm_verification", "event_summary_rewrite"]
+    }
   },
-  "schedule_status": {
-    "workflow_file": ".github/workflows/weekday-morning-update.yml",
-    "dst_handling": "Dual UTC cron (10:15 & 11:15 UTC Mon-Fri) + TZ=America/New_York hour==06 guard -> 06:15 ET year-round",
-    "update_flow_tested_live": true,
-    "cloud_manual_run_id": "46697138661",
+  "morning_0700_et_ledger": {
+    "timezone": "America/New_York",
+    "cloud_workflow_file": ".github/workflows/weekday-morning-update.yml",
     "cloud_schedule_enabled": false,
-    "cloud_schedule_note": "Intentionally disabled (disabled_manually) per R02 instruction until user designates production candidate."
+    "workflow_state": "disabled_manually",
+    "cloud_candidate_run_id": "46730430800",
+    "cloud_task_started_et": "2026-12-01T14:48:05-05:00",
+    "public_batch_published_et": "2026-12-01T14:48:11-05:00",
+    "mobile_unauth_first_seen_et": "2026-12-01T14:51:50-05:00",
+    "on_time_before_0700_et_verified": false,
+    "honest_assessment_note": "Real afternoon single-candidate run executed at 14:48 ET (post-07:00 ET); recurring cron intentionally left disabled per R03 rules. Not marked as '准时已验证'."
   },
   "permission_verification": {
-    "public_site_read_anonymous": "PASS — HTTP 200 on mobile 390x844 & desktop; anonymous POST rejected HTTP 405.",
-    "drive_folder_permissions": "Verified owner-only private permissions on R02 submission folder (no anyone permission)."
+    "public_site_read_anonymous": "PASS — 390x844 mobile & 1280x860 desktop HTTP 200; anonymous POST rejected HTTP 405.",
+    "drive_folder_permissions": "Private owner-only under parent shared directory; R01/R02 folders & R02 site untouched."
   }
 }

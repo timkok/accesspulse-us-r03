@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "target_url": "https://timkok.github.io/accesspulse-us-r03/",
+  "tested_at_et": "2026-12-01T14:51:44-05:00",
+  "mobile_first_seen_et": "2026-12-01T14:51:50-05:00",
+  "mobile_env": "Playwright Chromium 390x844 is_mobile=True has_touch=True (unauthenticated, zero cookies)",
+  "mobile_scroll_width": 390,
+  "mobile_client_width": 390,
+  "anonymous_post_http_status": 405,
+  "published_at_et": "2026-12-01T14:48:11-05:00",
+  "cutoff_et": "2026-12-01T14:48:11-05:00",
+  "last_full_success_et": "2026-12-01T14:46:29-05:00",
+  "batch_identity": "当前晨报归属：2026-12-01 批次（美东 America/New_York）",
+  "gap_summary": "本轮缺口：本轮失败/缺口来源：FDA Press Announcements (HTTP 404)；FDA Novel Drug Approvals 2026 (HTTP 404)（已保留其余正常来源数据，最近完整核查时间未前移）",
+  "hero_title": "UHC 商业及个人交易所医疗福利政策将取消 Leqvio (Inclisiran, J1306) 指定专科处方与单列既往 PCSK9 失败要求（2027-01-01 生效）",
+  "hero_direct_proof_href": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/index/commercial/leqvio-01012027.pdf#page=1",
+  "hero_prior_baseline_href": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/leqvio.pdf#page=2",
+  "explorer_search_matched": "匹配结果：1 / 22 条主事件",
+  "detail_proof_href": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/index/commercial/leqvio-01012027.pdf#page=1",
+  "detail_prior_href": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/leqvio.pdf#page=2",
+  "preserved_q_after_back": "Leqvio",
+  "usage_ledger_rows_rendered": 4,
+  "unchanged_demo_has_sha256": true,
+  "snapshots_restorable_ui": {
+    "r02": "2026-12-01T11:30:00-05:00",
+    "r01": "2026-12-01T07:00:00-05:00"
+  },
+  "desktop_zero_clear_count": "匹配结果：22 / 22 条主事件"
+}
