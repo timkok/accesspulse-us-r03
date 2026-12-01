@@ -11,9 +11,8 @@ Round 03 Live Production Playwright Acceptance Tests:
 """
 import json
 import os
+import subprocess
 import sys
-import urllib.request
-import urllib.error
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from pathlib import Path
@@ -26,13 +25,12 @@ OUT_DIR.mkdir(parents=True, exist_ok=True)
 et_now = datetime.now(ZoneInfo("America/New_York")).isoformat(timespec="seconds")
 
 # 1) Verify anonymous HTTP POST write/publish attempt fails
-post_status = None
-try:
-    req = urllib.request.Request(TARGET_URL, data=b'{"test":"unauth"}', method="POST")
-    urllib.request.urlopen(req, timeout=10)
-    post_status = 200
-except urllib.error.HTTPError as e:
-    post_status = e.code
+post_status = int(
+    subprocess.check_output(
+        ["curl", "-sS", "-o", "/dev/null", "-w", "%{http_code}", "-X", "POST", "-d", '{"test":"unauth"}', TARGET_URL],
+        timeout=15,
+    ).decode().strip()
+)
 
 with sync_playwright() as p:
     browser = p.chromium.launch()
