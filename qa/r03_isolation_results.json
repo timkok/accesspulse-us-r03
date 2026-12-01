@@ -1,0 +1,25 @@
+{
+  "test3_duplicate_delivery": {
+    "status": "PASS",
+    "first_delivery_events": 23,
+    "second_delivery_events": 23,
+    "revision_count_before_replay": 1,
+    "revision_count_after_replay": 1,
+    "second_run_skipped": 2,
+    "r01_restored_events": 18,
+    "r01_cutoff_et": "2026-12-01T07:00:00-05:00",
+    "r02_restored_events": 21,
+    "r02_cutoff_et": "2026-12-01T11:30:00-05:00"
+  },
+  "test4_source_failure_and_gap_retry": {
+    "status": "PASS",
+    "simulated_failed_source": "Federal Register API (CMS/FDA)",
+    "fail_run_status": "partial_failure",
+    "last_full_success_before_fail": "2026-12-01T14:46:29-05:00",
+    "last_full_success_during_fail": "2026-12-01T14:46:29-05:00",
+    "gap_summary_during_fail": "本轮失败/缺口来源：Federal Register API (CMS/FDA) (Simulated outage in isolated QA)（已保留其余正常来源数据，最近完整核查时间未前移）",
+    "recovery_run_status": "success",
+    "recovery_skipped_healthy_count": 7,
+    "last_full_success_after_recovery": "2026-12-01T14:53:00-05:00"
+  }
+}

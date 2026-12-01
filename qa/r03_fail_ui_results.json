@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "mobile_scroll_w": 390,
+  "hero_retained": "UHC 商业及个人交易所医疗福利政策将取消 Leqvio (Inclisiran, J1306) 指定专科处方与单列既往 PCSK9 失败要求（2027-01-01 生效）",
+  "fail_gap_visible": "本轮缺口：本轮失败/缺口来源：CMS Newsroom (Simulated source outage in isolated QA test)（已保留其余正常来源数据，最近完整核查时间未前移）",
+  "last_full_success_before_and_during_fail": "2026-12-01T14:46:29-05:00",
+  "recovered_last_full_success": "2026-12-01T14:56:00-05:00",
+  "recovered_gap_text": "本轮缺口：本轮 8 个自动化监测源全部 HTTP 200 正常；历史人工受限源（Medicaid.gov / Vertex / Coherus IR）及会员合同级表单仍按缺口保留。"
+}
