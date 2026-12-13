@@ -10,7 +10,8 @@
     "start": "node server.mjs",
     "ingest:check": "node pipeline/ingest.mjs --mode=live",
     "ingest:restore": "node pipeline/ingest.mjs --restore-snapshot",
-    "test:qa": "node tests/run_acceptance_tests.mjs"
+    "test:qa": "node tests/run_acceptance_tests.mjs",
+    "postbuild": "node scripts/pages-entry.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.511.0",
